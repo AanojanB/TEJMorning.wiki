@@ -64,3 +64,6 @@ void changeLights() {
   delay(3000);
 
 }``
+Incorrect Wiring Both Wires Connected to the board were connected to the ground
+
+Put one to 5V
