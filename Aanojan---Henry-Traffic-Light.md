@@ -10,8 +10,6 @@ Getting the Parts Together
 
 
 
-
-![IMG_20230424_095148](https://user-images.githubusercontent.com/131679513/234018061-9c6daffb-0376-40a4-b3eb-942b52a99005.jpg)
 ``int red = 10;
 int yellow = 9;
 int green = 8;
@@ -66,4 +64,6 @@ void changeLights() {
 }``
 Incorrect Wiring Both Wires Connected to the board were connected to the ground
 
-Put one to 5V
+Put one to 5V and the other one stays on ground
+
+![IMG_20230424_102013](https://user-images.githubusercontent.com/131679513/234030214-1ceec4b1-b214-49de-a8bb-fcd41c40210d.jpg)
