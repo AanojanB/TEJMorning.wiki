@@ -1,4 +1,4 @@
-Welcome to the TEJMorning wiki!
+``Welcome to the TEJMorning wiki!
 
 Getting the Parts Together
 
@@ -9,7 +9,10 @@ Getting the Parts Together
 
 
 
-int red = 10;
+
+
+![IMG_20230424_095148](https://user-images.githubusercontent.com/131679513/234018061-9c6daffb-0376-40a4-b3eb-942b52a99005.jpg)
+``int red = 10;
 int yellow = 9;
 int green = 8;
 int button = 13;
@@ -60,6 +63,4 @@ void changeLights() {
   digitalWrite(green, HIGH);
   delay(3000);
 
-}
-
-![IMG_20230424_095148](https://user-images.githubusercontent.com/131679513/234018061-9c6daffb-0376-40a4-b3eb-942b52a99005.jpg)
+}``
