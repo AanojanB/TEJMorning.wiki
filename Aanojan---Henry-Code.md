@@ -1,5 +1,14 @@
 Welcome to the TEJMorning wiki!
 
+Getting the Parts Together
+
+
+![IMG_20230421_091617](https://user-images.githubusercontent.com/131679513/234013939-66d5847d-e603-40c8-ad8b-4722436088e4.jpg)
+
+
+
+
+
 int red = 10;
 int yellow = 9;
 int green = 8;
