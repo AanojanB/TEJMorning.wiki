@@ -61,3 +61,5 @@ void changeLights() {
   delay(3000);
 
 }
+
+![IMG_20230424_095148](https://user-images.githubusercontent.com/131679513/234018061-9c6daffb-0376-40a4-b3eb-942b52a99005.jpg)
