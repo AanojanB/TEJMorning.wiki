@@ -1,4 +1,4 @@
-``Welcome to the TEJMorning wiki!
+Welcome to the TEJMorning wiki!
 
 Getting the Parts Together
 
