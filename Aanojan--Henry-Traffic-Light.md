@@ -160,7 +160,6 @@ Replaced the red resistor with buzzer as like warning sound to not cross or driv
 
 
 
-https://user-images.githubusercontent.com/131679513/234305790-90d4403a-a69b-4571-803b-e9430ba766e0.mp4
 
 
 
