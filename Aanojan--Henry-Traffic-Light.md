@@ -80,7 +80,66 @@ Code above was used to test if the button worked, gives you a 0 if you press the
 ![IMG_20230425_091722](https://user-images.githubusercontent.com/131679513/234289085-36ee5485-4770-415c-9348-1aef895d2a4f.jpg)
 
 
+Modify the code to change the traffic light sequence if the button is pressed
+
+````````int red = 10;
+int yellow =   9;
+int green = 8 ;
+int button = 12;
 
 
+
+void setup() {
+
+  pinMode(red, OUTPUT);
+  pinMode(yellow, OUTPUT);
+  pinMode(green, OUTPUT);
+
+  pinMode(button, INPUT);
+
+  digitalWrite(green, HIGH);
+  
+
+}
+
+void loop(){
+
+  if(digitalRead(button) == HIGH){
+   delay(15);
+     if(digitalRead(button) == HIGH){
+     changeLights();
+     //delay(15000);
+   }
+  
+    
+    }
+  
+  }
+
+void changeLights() {
+
+  digitalWrite(green, LOW);
+  digitalWrite(yellow, HIGH);
+  delay(3000);
+
+  digitalWrite(yellow, LOW);
+  digitalWrite(red, HIGH);
+  delay(5000);
+
+  digitalWrite(yellow, HIGH);
+  digitalWrite(red, LOW);
+  delay(2000);
+
+  digitalWrite(red, LOW);
+  digitalWrite(yellow, LOW);
+  digitalWrite(green, HIGH);
+  delay(3000);
+
+}
+
+Code works by,
+
+Traffic Light stays greens if you don' press the button but if you do press the button it will turn yellow then red then go back to green and it will stay green until you press the button.
+````````
 
 
