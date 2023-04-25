@@ -10,6 +10,17 @@ Getting the Parts Together
 
 
 
+
+
+
+Figuring out why the button wasn't working
+
+Button didn't work because of incorrect wiring
+
+Both wires were connected to the ground
+
+Put one wire in 5V and the other on ground
+
 ````int red = 10;
 int yellow = 9;
 int green = 8;
@@ -63,15 +74,7 @@ void changeLights() {
 
 }
 ````````
-Code above was used to test the button, when pressing gives you a 0
-
-Figuring out why the button wasn't working
-
-Button didn't work because of incorrect wiring
-
-Both wires were connected to the ground
-
-Put one wire in 5V and the other on ground
+Code above was used to test if the button worked, gives you a 0 if you press the button and it gives you a 1 if you don't press the button
 
 
 ![IMG_20230425_091722](https://user-images.githubusercontent.com/131679513/234289085-36ee5485-4770-415c-9348-1aef895d2a4f.jpg)
