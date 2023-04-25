@@ -146,10 +146,26 @@ Traffic Light stays greens if you don' press the button but if you do press the 
 
 Green Light Stopped Working
 
-Green light was fixed by reversing the sides, one of the sides was getting grounded
+Green light was fixed by reversing the sides, the wrong side was getting grounded
 
 
 https://user-images.githubusercontent.com/131679513/234304354-5c1f37db-517b-4ee7-be15-1d1751d243a0.mp4
+
+Tried adding a buzzer to the breadboard, added some wires and a resistor but didn't work.
+
+Then we tried adding buzzer in between the LED lights like resistor and that worked
+
+Replaced the red resistor with buzzer as like warning sound to not cross or drive when it is red
+
+
+
+
+https://user-images.githubusercontent.com/131679513/234305790-90d4403a-a69b-4571-803b-e9430ba766e0.mp4
+
+
+
+
+
 
 
 
