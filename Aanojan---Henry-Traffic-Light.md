@@ -63,7 +63,9 @@ void changeLights() {
 
 }``
 
-Incorrect Wiring Both Wires Connected to the board were connected to the ground
+Figuring out why tactile switch button wasn't working.
+
+Incorrect wiring, both wires connected to the board were connected to the ground.
 
 Put one to 5V and the other one stays on ground
 
