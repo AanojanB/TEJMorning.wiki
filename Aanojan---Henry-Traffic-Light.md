@@ -62,7 +62,7 @@ void changeLights() {
   delay(3000);
 
 }
-
+````````
 Figuring out why tactile switch button wasn't working. Used the code above to test if the button worked.
 
 
