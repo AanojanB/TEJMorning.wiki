@@ -63,7 +63,21 @@ void changeLights() {
 
 }
 ````````
-Figuring out why tactile switch button wasn't working. Used the code above to test if the button worked.
+Code above was used to test the button, when pressing gives you a 0
+
+Figuring out why the button wasn't working
+
+Button didn't work because of incorrect wiring
+
+Both wires were connected to the ground
+
+Put one wire in 5V and the other on ground
+
+
+![IMG_20230425_091722](https://user-images.githubusercontent.com/131679513/234289085-36ee5485-4770-415c-9348-1aef895d2a4f.jpg)
+
+
+
 
 
 
