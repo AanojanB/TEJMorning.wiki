@@ -149,4 +149,7 @@ Green Light Stopped Working
 Green light was fixed by reversing the sides, one of the sides was getting grounded
 
 
+https://user-images.githubusercontent.com/131679513/234304354-5c1f37db-517b-4ee7-be15-1d1751d243a0.mp4
+
+
 
