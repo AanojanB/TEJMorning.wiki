@@ -143,3 +143,10 @@ Traffic Light stays greens if you don' press the button but if you do press the 
 ````````
 
 
+
+Green Light Stopped Working
+
+Green light was fixed by reversing the sides, one of the sides was getting grounded
+
+
+
