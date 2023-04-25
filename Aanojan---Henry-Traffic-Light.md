@@ -10,7 +10,7 @@ Getting the Parts Together
 
 
 
-``int red = 10;
+````int red = 10;
 int yellow = 9;
 int green = 8;
 int button = 13;
@@ -61,7 +61,7 @@ void changeLights() {
   digitalWrite(green, HIGH);
   delay(3000);
 
-}``
+}
 
 Figuring out why tactile switch button wasn't working.
 
