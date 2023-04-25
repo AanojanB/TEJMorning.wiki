@@ -69,4 +69,5 @@ Incorrect wiring, both wires connected to the board were connected to the ground
 
 Put one to 5V and the other one stays on ground
 
-![IMG_20230424_102013](https://user-images.githubusercontent.com/131679513/234030214-1ceec4b1-b214-49de-a8bb-fcd41c40210d.jpg)
+![IMG_20230424_102013](https://user-images.githubusercontent.com/131679513/234287658-b3dcf1e4-725a-4728-bfbc-7c158fffc652.jpg)
+
