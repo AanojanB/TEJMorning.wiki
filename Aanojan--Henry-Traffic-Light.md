@@ -164,7 +164,78 @@ Checked the instruction on the assignment page and realized the buzzer it suppos
 
 Switched green resistor with the buzzer so it would make the sound when green
 
+Looked at the instructions again and saw that we needed to modify the code to make the buzzer make sound when its green.
 
+Moved buzzer and aligned the jumper wires with the pins, one went to side with power and the other one with the board number so it works with the code.
+
+
+
+![IMG_20230426_105149](https://user-images.githubusercontent.com/131679513/234615369-850e192d-aeb1-4ba2-99bd-762ba90c65b5.jpg)
+
+````````int red = 10;
+int yellow =   9;
+int green = 8 ;
+
+int buzzer = 13;
+
+int button = 12;
+
+
+
+
+void setup() {
+
+  pinMode(red, OUTPUT);
+  pinMode(yellow, OUTPUT);
+  pinMode(green, OUTPUT);
+
+  pinMode(buzzer, OUTPUT);
+
+  pinMode(button, INPUT);
+
+  digitalWrite(green, HIGH);
+  digitalWrite(buzzer, HIGH);
+  
+
+}
+
+void loop(){
+
+  
+  if(digitalRead(button) == HIGH){
+   delay(15);
+     if(digitalRead(button) == HIGH){
+     changeLights();
+     //delay(15000);
+   }
+  }
+
+
+  
+  }
+
+void changeLights() {
+
+  digitalWrite(green, LOW);
+  digitalWrite(buzzer, LOW);
+  digitalWrite(yellow, HIGH);
+  delay(3000);
+
+  digitalWrite(yellow, LOW);
+  digitalWrite(red, HIGH);
+  delay(5000);
+
+  digitalWrite(yellow, HIGH);
+  digitalWrite(red, LOW);
+  delay(2000);
+
+  digitalWrite(red, LOW);
+  digitalWrite(yellow, LOW);
+  digitalWrite(green, HIGH);
+    digitalWrite(buzzer, HIGH);
+  //delay(3000);
+
+}````````
 
 
 
