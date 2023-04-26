@@ -160,6 +160,9 @@ Replaced the red resistor with buzzer as like warning sound to not cross or driv
 
 https://user-images.githubusercontent.com/131679513/234600427-3c39f425-d502-4ae0-a52d-4c103612c9e6.mp4
 
+Checked the instruction on the assignment page and realized the buzzer it suppose to make it a sound when its green.
+
+Switched green resistor with the buzzer so it would make the sound when green
 
 
 
