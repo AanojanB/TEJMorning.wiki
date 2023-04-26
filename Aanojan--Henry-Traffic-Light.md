@@ -151,11 +151,16 @@ Green light was fixed by reversing the sides, the wrong side was getting grounde
 
 https://user-images.githubusercontent.com/131679513/234304354-5c1f37db-517b-4ee7-be15-1d1751d243a0.mp4
 
-Tried adding a buzzer to the breadboard, added some wires and a resistor but didn't work.
+Tried adding a buzzer to the breadboard, added some wires and a resistor but didn't figured out how to make it work.
 
-Then we tried adding buzzer in between the LED lights like resistor and that worked
+Then we tried adding buzzer in between the LED lights like resistor and that worked.
 
-Replaced the red resistor with buzzer as like warning sound to not cross or drive when it is red
+Replaced the red resistor with buzzer as like warning sound to not cross or drive when it is red.
+
+
+https://user-images.githubusercontent.com/131679513/234600427-3c39f425-d502-4ae0-a52d-4c103612c9e6.mp4
+
+
 
 
 
