@@ -324,7 +324,7 @@ void changeLights() {
 
 }
 ````````
-
+Added a 220 Ohm Resistor to quiet down the buzzer from being so loud
 
 
 
