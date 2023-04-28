@@ -235,7 +235,8 @@ void changeLights() {
     digitalWrite(buzzer, HIGH);
   //delay(3000);
 
-}````````
+}
+````````
 
 Added a RGB LED plugged all in the wires and resistors but the LED was acting weird and we suspected that it was because it was overlapping the button
 so we moved down to right so that it wouldn't overlap and mess up the RGB LED.
