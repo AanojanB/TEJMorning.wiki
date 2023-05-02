@@ -424,6 +424,8 @@ Added a 16x2 LCD to a another breadboard by connecting it to the same arduino bo
 
 ![IMG_20230502_092835](https://user-images.githubusercontent.com/131679513/235682653-7559bfbc-7eeb-4ee0-b39c-0aa1d4873179.jpg)
 
+Added the 50K potentiometer to the breadboard and the rest of the jumper wires to the breadboard to have the 16x2 LCD fully working.
+
 
 
 
