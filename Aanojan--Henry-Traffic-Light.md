@@ -419,3 +419,11 @@ Buzzer is wired to port 13. Button is wired to port 12. Red, yellow, and green L
 
 Running the TrafficLight.ino program and pressing the button will cause the light to change from red to green, then to yellow, then to red. The buzzer beeps when the green light is lit. The RGB LED represents the crossing sign for pedestrians, orange for "do not cross," white for "cross."
 
+
+Added a 16x2 LCD to a another breadboard by connecting it to the same arduino board just moving the jumper wires to the analog ports also the previous 5V jumper wire to 3V to connect the 5V to the breadboard with LCD. Found a website (https://circuitdigest.com/microcontroller-projects/interfacing-16x2-lcd-with-arduino#:~:text=Let's%20see%20how%20to%20connect,the%20GND%20through%20a%20220%CE%A9resistor.) to figure out how to connect the 16x2 LCD. Followed the guide so connected all the wires and aligned the LCD with the wire it was aligned on the guide then connected the USB A - USB B to the computer and arduino board and saw that the LCD worked.
+
+![IMG_20230502_092835](https://user-images.githubusercontent.com/131679513/235682653-7559bfbc-7eeb-4ee0-b39c-0aa1d4873179.jpg)
+
+
+
+
