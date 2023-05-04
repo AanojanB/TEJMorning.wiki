@@ -588,7 +588,10 @@ void changeLights() {
   lcd.write(byte(1));
 
 
-}````````
+}
+````````
+
+https://user-images.githubusercontent.com/131679513/236212065-42177d47-485b-4235-b428-01e6e7086126.mp4
 
 
 
