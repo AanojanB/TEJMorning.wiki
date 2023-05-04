@@ -788,7 +788,7 @@ void changeLights() {
 
 https://user-images.githubusercontent.com/131679513/236232790-7913a0e6-3664-413d-92f1-ed3cf93d0eaf.mp4
 
-
+Wanted to improve on the hand by using the 2 by 2 boxes so started to draw hand in pixel art 10 x 16
 
 
 
